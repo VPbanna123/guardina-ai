@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://your-backend-domain.com";
+const API_BASE_URL = "https://guardian-ai-hrww-git-master-kamal-nayan-kumars-projects.vercel.app/";
 
 class PersonaChatbot {
     
